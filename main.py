@@ -1,0 +1,10 @@
+s={1,4,53,8,35,4,5,7,2,5,6,3}
+print(s)
+ss={1,2,3,4,3,2,4}
+print(ss)
+sss=set([1,2,3,3,1,4,2,5,3,56,89,5])
+print(sss)
+s.remove(4)
+print(s)
+ss.pop()
+print(ss)
